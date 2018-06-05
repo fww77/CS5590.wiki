@@ -1,3 +1,2 @@
-![result1](https://github.com/fww77/CS5590/blob/master/ICP1/111.jpg)
-Welcome to the CS5590 wiki!
-[Main function](https://github.com/fww77/CS5590/blob/master/ICP1/icp1.py)
+![](https://github.com/fww77/CS5590/blob/master/ICP1/ICP1-Q1%262.jpg)
+Answers of question 1 and 2
